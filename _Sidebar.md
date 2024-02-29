@@ -4,5 +4,5 @@
 * [Installation](./Installation)
 * [Getting started](./Getting-started)
 
-### Additional Information
+### Extra
 * [FAQ](./FAQ)
