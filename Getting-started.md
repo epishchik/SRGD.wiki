@@ -1,1 +1,1 @@
-## Information about different setups.
+## Information about different setups
