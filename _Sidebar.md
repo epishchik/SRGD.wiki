@@ -1,7 +1,7 @@
 ### Introduction
+* [Getting started](./Getting-started)
 
-- [Getting started](./Getting-started)
+***
 
 ### Additional Information
-
-- [FAQ](./FAQ)
+* [FAQ](./FAQ)
