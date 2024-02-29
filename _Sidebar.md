@@ -1,6 +1,7 @@
 [Home](./Home)
 
-### Introduction
+### Tutorial
+* [Installation](./Installation)
 * [Getting started](./Getting-started)
 
 ### Additional Information
