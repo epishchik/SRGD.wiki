@@ -87,6 +87,13 @@ docker compose up -d --build
 
 ### Web API service
 
-Use docker compose to create the service, there are two profiles to use:
+Use docker compose to build the service, there are two profiles to use:
 - torch_backend: models will use pytorch checkpoints and backend.
 - triton_backend: triton will operate models and inference process via API.
+
+```bash
+docker compose --profile torch_backend up -d --build
+docker compose --profile triton_backend up -d --build
+```
+
+Bugfix for ["Failed to initialize NVML: Unknown Error"](https://bbs.archlinux.org/viewtopic.php?id=266915) when running `nvidia-smi` inside an api container.
