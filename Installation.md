@@ -28,6 +28,33 @@ But if you don't want to bother with poetry, you can use the traditional [requir
 pip install -r requirements.txt
 ```
 
+### Download weights
+
+#### DVC
+
+Use dvc to download weights and other data from Yandex S3.
+```bash
+dvc pull
+```
+
+#### Pickle
+
+Use the [direct link](https://disk.yandex.ru/d/P1w6Tis0cjoclQ) or the script below.
+```bash
+cd utils
+python3 download_weights.py \
+  --download-source "https://disk.yandex.ru/d/P1w6Tis0cjoclQ"
+```
+
+#### Onnx
+
+Use the [direct link](https://disk.yandex.ru/d/csDaOUeCKxQk7g) or the script below.
+```bash
+cd utils
+python3 download_weights.py \
+  --download-source "https://disk.yandex.ru/d/csDaOUeCKxQk7g"
+```
+
 ### TensorRT & Triton
 
 #### TensorRT
