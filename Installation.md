@@ -48,4 +48,41 @@ export PATH="/usr/src/tensorrt/bin:$PATH"
 
 ### MLFlow + S3 + PostgreSQL
 
+Enter your credentials in the [.env](https://github.com/Pe4enIks/SRGB/blob/main/mlflow/.env) file.
+
+Set up your [AWS credentials](https://docs.aws.amazon.com/cli/latest/userguide/cli-configure-files.html).
+```bash
+mkdir -p ~/.aws
+nano ~/.aws/credentials
+```
+
+```text
+[default]
+aws_access_key_id = access_key_id
+aws_secret_access_key = secret_access_key
+```
+
+Set up your [MLFlow credentials](https://mlflow.org/docs/latest/auth/index.html#using-credentials-file).
+```bash
+mkdir -p ~/.mlflow
+touch ~/.mlflow/credentials
+```
+
+```text
+[mlflow]
+mlflow_tracking_username = user
+mlflow_tracking_password = password
+```
+
+Set up the environment variable `MLFLOW_S3_ENDPOINT_URL`.
+```bash
+export MLFLOW_S3_ENDPOINT_URL="http://localhost:9000"
+```
+
+Now you can create the entire setup in a single command using a written docker-compose.yaml file.
+```bash
+cd mlflow
+docker compose up -d --build
+```
+
 ### Web API service
