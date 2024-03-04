@@ -90,5 +90,3 @@ docker compose up -d --build
 Use docker compose to create the service, there are two profiles to use:
 - torch_backend: models will use pytorch checkpoints and backend.
 - triton_backend: triton will operate models and inference process via API.
-
-docker compose --profile torch_backend build
