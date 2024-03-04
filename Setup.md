@@ -1,4 +1,4 @@
-### Configure environment
+## Configure environment
 
 I'd recommend using [poetry](https://python-poetry.org/) because it's great for solving problems with project dependencies, and I've used it as my main package manager.
 
@@ -26,16 +26,16 @@ But if you don't want to bother with poetry, you can use the traditional [requir
 pip install -r requirements.txt
 ```
 
-### Download weights
+## Download weights
 
-#### DVC
+### DVC
 
 Use dvc to download weights and other data from Yandex S3.
 ```bash
 dvc pull
 ```
 
-#### Pickle
+### Pickle
 
 Use the [direct link](https://disk.yandex.ru/d/P1w6Tis0cjoclQ) or the script below.
 ```bash
@@ -44,7 +44,7 @@ python3 download_weights.py \
   --download-source "https://disk.yandex.ru/d/P1w6Tis0cjoclQ"
 ```
 
-#### Onnx
+### Onnx
 
 Use the [direct link](https://disk.yandex.ru/d/csDaOUeCKxQk7g) or the script below.
 ```bash
@@ -53,9 +53,9 @@ python3 download_weights.py \
   --download-source "https://disk.yandex.ru/d/csDaOUeCKxQk7g"
 ```
 
-### TensorRT & Triton
+## TensorRT & Triton
 
-#### TensorRT
+### TensorRT
 
 There are two ways to get TensorRT:
 - Follow the official [guide](https://docs.nvidia.com/deeplearning/tensorrt/install-guide/index.html) and install it locally.
@@ -66,13 +66,14 @@ If you choose local installation don't forget to add trtexec to PATH.
 export PATH="/usr/src/tensorrt/bin:$PATH"
 ```
 
-#### Triton
+### Triton
+There are preconfigured config.pbtxt files in the [triton_models](https://github.com/Pe4enIks/SRGB/tree/main/triton_models) folder, all you need to do is place model.plan in the correct folders.
 
-- Convert onnx models to .plan using the [onnx2trt.sh](https://github.com/Pe4enIks/SRGB/blob/main/optimization/onnx2trt.sh) script.
+- Convert onnx models to .plan using the [onnx2trt.sh](https://github.com/Pe4enIks/SRGB/blob/main/optimization/onnx2trt.sh) script, 
 - Install [nvidia-docker](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html).
 - Pull the official [docker image](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/tritonserver).
 
-### MLFlow + S3 + PostgreSQL
+## MLFlow + S3 + PostgreSQL
 
 Enter your credentials in the [.env](https://github.com/Pe4enIks/SRGB/blob/main/mlflow/.env) file.
 
@@ -111,7 +112,7 @@ cd mlflow
 docker compose up -d --build
 ```
 
-### Web API service
+## Web API service
 
 Use docker compose to build the service, there are two profiles to use:
 - torch_backend: models will use pytorch checkpoints and backend.
