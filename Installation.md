@@ -70,6 +70,7 @@ export PATH="/usr/src/tensorrt/bin:$PATH"
 
 #### Triton
 
+- Convert onnx models to .plan using the [onnx2trt.sh](https://github.com/Pe4enIks/SRGB/blob/main/optimization/onnx2trt.sh) script.
 - Install [nvidia-docker](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html).
 - Pull the official [docker image](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/tritonserver).
 
