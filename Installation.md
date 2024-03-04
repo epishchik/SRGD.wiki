@@ -34,7 +34,7 @@ pip install -r requirements.txt
 
 There are two ways to get TensorRT:
 - Follow the official [guide](https://docs.nvidia.com/deeplearning/tensorrt/install-guide/index.html) and install it locally.
-- Use the official [docker image](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/tensorrt).
+- Pull the official [docker image](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/tensorrt).
 
 If you choose local installation don't forget to add trtexec to PATH.
 ```bash
@@ -44,7 +44,7 @@ export PATH="/usr/src/tensorrt/bin:$PATH"
 #### Triton
 
 - Install [nvidia-docker](https://docs.nvidia.com/datacenter/cloud-native/container-toolkit/latest/install-guide.html).
-- Use the official [docker image](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/tritonserver).
+- Pull the official [docker image](https://catalog.ngc.nvidia.com/orgs/nvidia/containers/tritonserver).
 
 ### MLFlow + S3 + PostgreSQL
 
