@@ -1,7 +1,7 @@
 [Home](./Home)
 
 ### Tutorial
-* [Installation](./Installation)
+* [Setup](./Setup)
 * [Getting started](./Getting-started)
 
 ### Dataset
