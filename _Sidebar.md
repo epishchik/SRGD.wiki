@@ -10,7 +10,6 @@
 
 ### Models
 * [Overview](./Models-overview)
-* [Download](./Models-download)
 
 ### Extra
 * [FAQ](./FAQ)
