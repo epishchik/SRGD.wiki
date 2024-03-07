@@ -12,5 +12,5 @@
 * [Overview](./Models-overview)
 
 ### Extra
-* [Kaggle Competition]((./Kaggle-competition)
+* [Kaggle Competition](./Kaggle-competition)
 * [FAQ](./FAQ)
