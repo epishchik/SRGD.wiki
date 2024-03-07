@@ -1,6 +1,6 @@
 ## About
 
-[Competition link](https://www.kaggle.com/competitions/super-resolution-in-video-games).
+A [competition](https://www.kaggle.com/competitions/super-resolution-in-video-games) based on the SRGB dataset has been launched on the Kaggle platform and will run until August 31, 2024. The SRGB dataset will be publicly available on Huggingface after the competition ends.
 
 ## Description
 ### Context
@@ -15,3 +15,51 @@ There aren't a lot of datasets for super resolution in games, so we hope that th
 - [Collection of Super Resolution papers](https://github.com/ChaofWang/Awesome-Super-Resolution)
 - [NVIDIA DLSS](https://developer.nvidia.com/rtx/dlss)
 - [AMD FSR](https://www.amd.com/en/technologies/fidelityfx-super-resolution)
+
+## Evaluation
+Submissions are evaluated on [Peak Signal-to-Noise Ratio (PSNR)](https://en.wikipedia.org/wiki/Peak_signal-to-noise_ratio) between the predicted high resolution images and the observed high resolution images.
+
+### Submission File
+For each `id` in the test set, you need to take the `filename` image from the `test/lr` folder, predict the high-resolution image and encode it using [rle](https://en.wikipedia.org/wiki/Run-length_encoding), [zlib](https://docs.python.org/3/library/zlib.html#zlib.compress), and [base64](https://docs.python.org/3/library/base64.html#base64.b64encode). Note that the `rle` column consists of `str` with `bytes` in it, the metric calculation script will use the `eval` function to get `bytes` from `str`.
+
+    id,filename,rle
+    0,"00321.png","b'eNpj4AIAAAwACw=='"
+    1,"02346.png","b'eNpj4AIAAAwACw=='"
+    2,"00505.png","b'eNpj4AIAAAwACw=='"
+    etc.
+
+### Encoding Script
+To encode a single frame, use the example below. Other scripts that may be useful can be found [here](https://github.com/Pe4enIks/SRGB/tree/main/kaggle).
+
+```python
+import base64
+import zlib
+
+import cv2
+import numpy as np
+
+
+def encode(img: np.ndarray) -> bytes:
+    img_to_encode = img.astype(np.uint8)
+    img_to_encode = img_to_encode.flatten()
+    img_to_encode = np.append(img_to_encode, -1)
+
+    cnt, rle = 1, []
+    for i in range(1, img_to_encode.shape[0]):
+        if img_to_encode[i] == img_to_encode[i - 1]:
+            cnt += 1
+            if cnt > 255:
+                rle += [img_to_encode[i - 1], 255]
+                cnt = 1
+        else:
+            rle += [img_to_encode[i - 1], cnt]
+            cnt = 1
+
+    compressed = zlib.compress(bytes(rle), zlib.Z_BEST_COMPRESSION)
+    base64_bytes = base64.b64encode(compressed)
+    return base64_bytes
+
+
+img = cv2.imread("filename")
+encoded_img = str(encode(img))
+```
