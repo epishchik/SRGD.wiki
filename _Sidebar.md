@@ -2,7 +2,6 @@
 
 ### Tutorial
 * [Setup](./Setup)
-* [Getting started](./Getting-started)
 
 ### Dataset
 * [Overview](./Dataset-overview)
