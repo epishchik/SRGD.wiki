@@ -1,3 +1,9 @@
+## Submodules
+Pull all submodules.
+```bash
+git submodule update --init --recursive
+```
+
 ## Configure environment
 
 I'd recommend using [poetry](https://python-poetry.org/) because it's great for solving problems with project dependencies, and I've used it as my main package manager.
