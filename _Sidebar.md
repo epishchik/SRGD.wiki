@@ -1,5 +1,3 @@
-[Home](./Home)
-
 ### Tutorial
 * [Setup](./Setup)
 
