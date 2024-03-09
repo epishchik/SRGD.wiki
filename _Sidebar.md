@@ -1,13 +1,13 @@
-### Tutorial
+## Tutorial
 * [Setup](./Setup)
 
-### Dataset
+## Dataset
 * [Overview](./Dataset-overview)
 * [Download](./Dataset-download)
 
-### Models
+## Models
 * [Overview](./Models-overview)
 
-### Extra
+## Extra
 * [Kaggle Competition](./Kaggle-competition)
 * [FAQ](./FAQ)
