@@ -7,6 +7,7 @@ python -m unittest discover -s tests/
 ```
 
 ## Coverage
+If you want to add other python source files to the coverage, you should change the "source" option in the [pyproject.toml](https://github.com/Pe4enIks/SRGB/blob/main/pyproject.toml) file.
 ```bash
 coverage run
 ```
