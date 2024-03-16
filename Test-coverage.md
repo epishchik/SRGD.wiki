@@ -33,6 +33,3 @@ or
 ```bash
 python -m coverage html --directory html_coverage && open html_coverage/index.html
 ```
-
-## Example
-<img src="https://github.com/Pe4enIks/SRGB/assets/57502208/8cf54344-d176-46ef-a553-edda50c2c1ec" height="480" />
