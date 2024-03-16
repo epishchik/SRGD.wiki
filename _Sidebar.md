@@ -1,4 +1,4 @@
-[SRGB](https://github.com/Pe4enIks/SRGB)
+[Home](./Home)
 
 ### Tutorial
 * [Setup](./Setup)
