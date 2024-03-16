@@ -17,4 +17,5 @@
 
 ### Extra
 * [Kaggle Competition](./Kaggle-competition)
+* [Test Coverage](./Test-coverage)
 * [FAQ](./FAQ)
