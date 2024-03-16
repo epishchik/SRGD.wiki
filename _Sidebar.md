@@ -1,13 +1,13 @@
 [Home](./Home)
 
-General
+### General
 * [Setup](./Setup)
 * [Test Coverage](./Test-coverage)
 
-Metrics
+### Metrics
 * [Overview](./Metrics-overview)
 * [Game Engine Data](./Metrics-game-engine-data)
 * [Downscaled Data](./Metrics-downscaled-data)
 
-Extra
+### Extra
 * [Kaggle Competition](./Kaggle-competition)
