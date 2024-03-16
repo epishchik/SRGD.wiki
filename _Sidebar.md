@@ -1,13 +1,6 @@
 * [Home](./Home)
 * [Setup](./Setup)
 
-### Dataset
-* [Overview](./Dataset-overview)
-* [Download](./Dataset-download)
-
-### Models
-* [Overview](./Models-overview)
-
 ### Metrics
 * [Overview](./Metrics-overview)
 * [Game Engine Data](./Metrics-game-engine-data)
