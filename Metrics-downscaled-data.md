@@ -13,5 +13,3 @@
 |    TYPE    |  LR  |  HR   | PSNR ↑  | SSIM ↑ | FSIM ↑ | LPIPS ↓ | HaarPSI ↑ | BRISQUE ↓ |
 |:----------:|:----:|:-----:|:-------:|:------:|:------:|:-------:|:---------:|:---------:|
 | [Pretrained](https://github.com/Pe4enIks/SRGB/blob/main/configs/model/pretrained/EMT_x4.yaml) | 270p | 1080p | 24.4839 | 0.6062 | 0.8182 | 0.5907  |  0.4338   |  60.0661  |
-
-## ResShift
