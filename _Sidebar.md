@@ -1,4 +1,3 @@
-### General
 * [Home](./Home)
 * [Setup](./Setup)
 
