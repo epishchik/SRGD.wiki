@@ -1,6 +1,4 @@
-[Home](./Home)
-
-### Tutorial
+* [Home](./Home)
 * [Setup](./Setup)
 
 ### Dataset
