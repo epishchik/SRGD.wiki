@@ -8,6 +8,7 @@ We've collected a dataset mostly using the [Unreal Engine](https://www.unrealeng
 
 ## Examples
 
-Original HR (1080p)        |  Pretrained Real-ESRGAN x4 (270p -> 1080p) |Finetuned Real-ESRGAN x4 (270p -> 1080p)|
-:-------------------------:|:-------------------------:|:-------:|
-<img src="https://github.com/Pe4enIks/SRGB/blob/main/images/examples/stylized_rendering.png" width="480" />  |  <img src="https://github.com/Pe4enIks/SRGB/blob/main/images/examples/stylized_rendering_pr.png" width="480" /> | <img src="https://github.com/Pe4enIks/SRGB/blob/main/images/examples/stylized_rendering_ft.png" width="480" />
+Original HR        |  Pretrained Real-ESRGAN | Finetuned Real-ESRGAN |
+:-----------------:|:-------------------------:|:-------:|
+| 1080p | 270p $\rightarrow$ 1080p | 270p $\rightarrow$ 1080p |
+<img src="https://github.com/Pe4enIks/SRGB/blob/main/images/examples/stylized_rendering.png" width="480" />  |  <img src="https://github.com/Pe4enIks/SRGB/blob/main/images/examples/stylized_rendering_pr.png" width="480" /> | <img src="https://github.com/Pe4enIks/SRGB/blob/main/images/examples/stylized_rendering_ft.png" width="480" /> |
