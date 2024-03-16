@@ -22,7 +22,7 @@ coverage report
 ```
 or
 ```bash
-python -m coverage report --fail-under 75 --show-missing
+python -m coverage report --show-missing
 ```
 
 Get html coverage report.
