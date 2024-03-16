@@ -1,5 +1,8 @@
-* [Home](./Home)
+[Home](./Home)
+
+### General
 * [Setup](./Setup)
+* [Test Coverage](./Test-coverage)
 
 ### Metrics
 * [Overview](./Metrics-overview)
@@ -8,4 +11,3 @@
 
 ### Extra
 * [Kaggle Competition](./Kaggle-competition)
-* [Test Coverage](./Test-coverage)
