@@ -40,6 +40,19 @@ import numpy as np
 
 
 def encode(img: np.ndarray) -> bytes:
+    """
+    Lossless encoding of images for submission on kaggle platform.
+
+    Parameters
+    ----------
+    img : np.ndarray
+        cv2.imread(f) - BGR image in (h, w, c) format, c = 3 (even for png format).
+
+    Returns
+    -------
+    bytes
+        Encoded image as bytes.
+    """
     img_to_encode = img.astype(np.uint8)
     img_to_encode = img_to_encode.flatten()
     img_to_encode = np.append(img_to_encode, -1)
